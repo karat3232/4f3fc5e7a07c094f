@@ -1,0 +1,531 @@
+[Script Info]
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 1280
+PlayResY: 720
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,40,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1,0,2,20,20,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:01.13,0:00:06.38,Default,,0,0,0,,[MIKI] The first school term\Nis drawing to a close.
+Dialogue: 1,0:00:06.38,0:00:07.80,Default,,0,0,0,,I have to admit,
+Dialogue: 1,0:00:07.80,0:00:10.55,Default,,0,0,0,,I was kinda depressed\Nat the start of the year.
+Dialogue: 1,0:00:10.55,0:00:15.14,Default,,0,0,0,,But before I knew it,\Nmonths had come and gone.
+Dialogue: 1,0:00:15.14,0:00:17.81,Default,,0,0,0,,It's all thanks to\Nmy amazing friends.
+Dialogue: 1,0:00:17.81,0:00:21.15,Default,,0,0,0,,And the fun times\Nwe share together.
+Dialogue: 1,0:00:21.15,0:00:22.57,Default,,0,0,0,,[AYA]\NHiya, Miki!
+Dialogue: 1,0:00:22.57,0:00:24.98,Default,,0,0,0,,Let's eat lunch up\Non the roof today!
+Dialogue: 1,0:00:24.98,0:00:27.78,Default,,0,0,0,,That sounds nice,\Nbut it's too hot.
+Dialogue: 1,0:00:27.78,0:00:30.24,Default,,0,0,0,,[AYA]\NMm... Them's the breaks.
+Dialogue: 1,0:00:30.24,0:00:31.91,Default,,0,0,0,,Hey! It's Midori!
+Dialogue: 1,0:00:31.91,0:00:34.24,Default,,0,0,0,,Yay! The gang's all here!
+Dialogue: 1,0:00:37.04,0:00:39.83,Default,,0,0,0,,I'm sorry. I work my\Npart-time job after school.
+Dialogue: 1,0:00:39.83,0:00:43.63,Default,,0,0,0,,Uh! Come on, Midori. Please!\NYou have to make an exception!
+Dialogue: 1,0:00:43.63,0:00:45.17,Default,,0,0,0,,[MIKI]\NI know that girl.
+Dialogue: 1,0:00:45.17,0:00:47.59,Default,,0,0,0,,She's the student council\Nvice president.
+Dialogue: 1,0:00:47.59,0:00:50.09,Default,,0,0,0,,I offer my humblest apologies.
+Dialogue: 1,0:00:50.09,0:00:52.68,Default,,0,0,0,,If there are no further\Ninquiries, I'll be going.
+Dialogue: 1,0:00:52.68,0:00:53.72,Default,,0,0,0,,[REN]\NWait!
+Dialogue: 1,0:00:53.72,0:00:55.01,Default,,0,0,0,,[MIDORI]\NWell then, shall we?
+Dialogue: 1,0:00:55.01,0:00:58.10,Default,,0,0,0,,Yeah, okay. Coming.
+Dialogue: 1,0:02:35.20,0:02:37.58,Default,,0,0,0,,[REN]\NOkay! As previously discussed,
+Dialogue: 1,0:02:37.58,0:02:39.29,Default,,0,0,0,,we're going to make this\Nyear's school festival
+Dialogue: 1,0:02:39.29,0:02:41.95,Default,,0,0,0,,the most memorable and\Noriginal it's ever been!
+Dialogue: 1,0:02:41.95,0:02:43.87,Default,,0,0,0,,To do this, I asked you\Nall to come up with
+Dialogue: 1,0:02:43.87,0:02:46.21,Default,,0,0,0,,as many creative concepts\Nas possible.
+Dialogue: 1,0:02:46.21,0:02:47.79,Default,,0,0,0,,Whacha got for me?
+Dialogue: 1,0:02:47.79,0:02:49.46,Default,,0,0,0,,[BOTH grunt]
+Dialogue: 1,0:02:49.46,0:02:53.05,Default,,0,0,0,,Well, we did manage to devise\Na handful of things, but...
+Dialogue: 1,0:02:53.05,0:02:55.34,Default,,0,0,0,,They're not memorable\Nor original.
+Dialogue: 1,0:02:55.34,0:02:57.09,Default,,0,0,0,,I guess it's easier\Nsaid than done.
+Dialogue: 1,0:02:57.09,0:02:59.72,Default,,0,0,0,,That's all part of the\Nbrainstorming process!
+Dialogue: 1,0:02:59.72,0:03:02.14,Default,,0,0,0,,We can do this!\NIf we put our heads together,
+Dialogue: 1,0:03:02.14,0:03:04.89,Default,,0,0,0,,I'm sure we can think\Nof something great!
+Dialogue: 1,0:03:08.65,0:03:11.11,Default,,0,0,0,,[REN]\NGotta say, I'm disappointed.
+Dialogue: 1,0:03:11.11,0:03:13.74,Default,,0,0,0,,Every single thing listed\Nup there is so boring.
+Dialogue: 1,0:03:13.74,0:03:16.11,Default,,0,0,0,,I mean, a hot dog\Neating contest?
+Dialogue: 1,0:03:16.11,0:03:18.49,Default,,0,0,0,,Who came up with that\Naward-winning suggestion?
+Dialogue: 1,0:03:18.49,0:03:20.62,Default,,0,0,0,,Uh. You did, Vice President.
+Dialogue: 1,0:03:20.62,0:03:21.58,Default,,0,0,0,,[REN]\NUh!
+Dialogue: 1,0:03:21.58,0:03:23.79,Default,,0,0,0,,Let's face it.\NWe're just not capable
+Dialogue: 1,0:03:23.79,0:03:25.92,Default,,0,0,0,,of pulling off something\Nnew and unheard of.
+Dialogue: 1,0:03:25.92,0:03:27.21,Default,,0,0,0,,It may be monotonous,
+Dialogue: 1,0:03:27.21,0:03:29.21,Default,,0,0,0,,but I think we should remain\Nwithin our wheelhouse.
+Dialogue: 1,0:03:29.21,0:03:31.84,Default,,0,0,0,,[REN] Unacceptable!\NI'm the one in charge!
+Dialogue: 1,0:03:31.84,0:03:34.34,Default,,0,0,0,,Due to the president's mishap,\Nthe burden falls to me.
+Dialogue: 1,0:03:34.34,0:03:37.09,Default,,0,0,0,,And I say we make him proud!
+Dialogue: 1,0:03:37.09,0:03:39.93,Default,,0,0,0,,[TANAKA] Mr. President!\NI wish you a swift recovery.
+Dialogue: 1,0:03:39.93,0:03:42.60,Default,,0,0,0,,You'll be back\Nbefore you know it!
+Dialogue: 1,0:03:42.60,0:03:45.43,Default,,0,0,0,,Uh? It looks like you'll\Nneed to cover for me.
+Dialogue: 1,0:03:45.43,0:03:47.31,Default,,0,0,0,,I'm counting on you.
+Dialogue: 1,0:03:48.35,0:03:50.19,Default,,0,0,0,,[REN] This will be the\Nbest festival our school
+Dialogue: 1,0:03:50.19,0:03:53.78,Default,,0,0,0,,has ever seen, or my name's\Nnot Ren Shibusawa!
+Dialogue: 1,0:03:53.78,0:03:57.53,Default,,0,0,0,,It may not be easy, but\Nnothing worth having is!
+Dialogue: 1,0:04:05.45,0:04:07.46,Default,,0,0,0,,I won't let you down.
+Dialogue: 1,0:04:08.79,0:04:10.50,Default,,0,0,0,,[REN] It all started\Nwhen I first became
+Dialogue: 1,0:04:10.50,0:04:12.80,Default,,0,0,0,,student council vice president.
+Dialogue: 1,0:04:12.80,0:04:15.09,Default,,0,0,0,,That said, let's address\Nthe next issue.
+Dialogue: 1,0:04:15.09,0:04:18.47,Default,,0,0,0,,[YUTO] I see! You're a\Nhumanities-type guy, huh?
+Dialogue: 1,0:04:18.47,0:04:19.64,Default,,0,0,0,,Could of fooled me.
+Dialogue: 1,0:04:19.64,0:04:22.72,Default,,0,0,0,,Yeah, sorta. It's not that\NI'm a humanities type,
+Dialogue: 1,0:04:22.72,0:04:24.64,Default,,0,0,0,,I'm just even worse\Nat math and science.
+Dialogue: 1,0:04:24.64,0:04:26.39,Default,,0,0,0,,[BOTH laugh]
+Dialogue: 1,0:04:26.39,0:04:28.19,Default,,0,0,0,,[REN] Sorry to interrupt\Nyour lovely tête-á-tête,
+Dialogue: 1,0:04:28.19,0:04:29.65,Default,,0,0,0,,but we're trying\Nto have a meeting!
+Dialogue: 1,0:04:29.65,0:04:31.31,Default,,0,0,0,,Don't worry, I'm listening.
+Dialogue: 1,0:04:31.31,0:04:35.28,Default,,0,0,0,,Glad to see you're taking\Nyour job so seriously, VP.
+Dialogue: 1,0:04:35.28,0:04:37.19,Default,,0,0,0,,No more side discussions.
+Dialogue: 1,0:04:37.19,0:04:39.07,Default,,0,0,0,,Remain focused\Nuntil we're finished.
+Dialogue: 1,0:04:39.07,0:04:41.41,Default,,0,0,0,,Copy that! [chuckles]
+Dialogue: 1,0:04:41.41,0:04:42.83,Default,,0,0,0,,[REN]\NThere were two things I learned
+Dialogue: 1,0:04:42.83,0:04:44.24,Default,,0,0,0,,right away about Aoshima.
+Dialogue: 1,0:04:44.24,0:04:47.71,Default,,0,0,0,,He was tall and he thought\Neverything was one big joke.
+Dialogue: 1,0:04:47.71,0:04:50.25,Default,,0,0,0,,Despite his easygoing\Nattitude, he was popular
+Dialogue: 1,0:04:50.25,0:04:53.25,Default,,0,0,0,,with all students, no matter\Ntheir grade or gender.
+Dialogue: 1,0:04:53.25,0:04:55.80,Default,,0,0,0,,Initially, I hated him.
+Dialogue: 1,0:04:56.55,0:04:58.84,Default,,0,0,0,,[REN]\NI have a question.
+Dialogue: 1,0:04:58.84,0:05:02.43,Default,,0,0,0,,What made you decide to run\Nfor student council president?
+Dialogue: 1,0:05:02.43,0:05:04.43,Default,,0,0,0,,Where is this coming from?
+Dialogue: 1,0:05:04.43,0:05:06.35,Default,,0,0,0,,[REN] Council members\Nshould all be model students
+Dialogue: 1,0:05:06.35,0:05:08.89,Default,,0,0,0,,who follow the rules to a T\Nand lead by example.
+Dialogue: 1,0:05:08.89,0:05:10.60,Default,,0,0,0,,Yet you lead by\Nbending the rules
+Dialogue: 1,0:05:10.60,0:05:12.27,Default,,0,0,0,,like they're made out of taffy.
+Dialogue: 1,0:05:12.27,0:05:13.65,Default,,0,0,0,,You're so oblivious.
+Dialogue: 1,0:05:13.65,0:05:16.11,Default,,0,0,0,,How can you expect other\Nstudents to abide by guidelines
+Dialogue: 1,0:05:16.11,0:05:19.07,Default,,0,0,0,,if you're constantly acting\Nlike they don't exist?
+Dialogue: 1,0:05:19.07,0:05:21.99,Default,,0,0,0,,Wow. I guess I never\Nlooked at it that way.
+Dialogue: 1,0:05:21.99,0:05:22.99,Default,,0,0,0,,What?
+Dialogue: 1,0:05:22.99,0:05:25.03,Default,,0,0,0,,Well, I haven't put\Nthat much thought
+Dialogue: 1,0:05:25.03,0:05:26.74,Default,,0,0,0,,into being a model student.
+Dialogue: 1,0:05:26.74,0:05:29.96,Default,,0,0,0,,And living by the rulebook\Nwas never really my style.
+Dialogue: 1,0:05:29.96,0:05:31.33,Default,,0,0,0,,[REN]\NNo kidding.
+Dialogue: 1,0:05:31.33,0:05:33.92,Default,,0,0,0,,People threw away their votes\Non him because he's popular
+Dialogue: 1,0:05:33.92,0:05:36.88,Default,,0,0,0,,and only cares about\Nhaving a good time.
+Dialogue: 1,0:05:36.88,0:05:39.63,Default,,0,0,0,,And I'm stuck being\Nhis unlucky lackey.
+Dialogue: 1,0:05:39.63,0:05:42.93,Default,,0,0,0,,[YUTO] But, I didn't just run\Nfor president because I could.
+Dialogue: 1,0:05:42.93,0:05:44.39,Default,,0,0,0,,There's a reason.
+Dialogue: 1,0:05:44.39,0:05:45.64,Default,,0,0,0,,It's simple.
+Dialogue: 1,0:05:45.64,0:05:48.72,Default,,0,0,0,,There's no greater joy than\Nbringing smiles to everyone.
+Dialogue: 1,0:05:48.72,0:05:49.93,Default,,0,0,0,,[gasps]
+Dialogue: 1,0:05:49.93,0:05:51.60,Default,,0,0,0,,[YUTO] Being a part\Nof the student council
+Dialogue: 1,0:05:51.60,0:05:54.65,Default,,0,0,0,,seemed like a good way\Nto achieve that, y'know?
+Dialogue: 1,0:05:54.65,0:05:56.15,Default,,0,0,0,,Here.
+Dialogue: 1,0:05:56.15,0:05:58.32,Default,,0,0,0,,It's the overview of\Nnext year's budget.
+Dialogue: 1,0:05:58.32,0:06:00.74,Default,,0,0,0,,You asked Kimura to write\None up for you, yeah?
+Dialogue: 1,0:06:00.74,0:06:03.03,Default,,0,0,0,,Awesome! It got\Nfinished so fast!
+Dialogue: 1,0:06:03.03,0:06:05.87,Default,,0,0,0,,He had me worried at first,\Nbut he pulled it off!
+Dialogue: 1,0:06:05.87,0:06:08.37,Default,,0,0,0,,[YUTO] Not quite. Tanaka's\Nthe one who pulled it off.
+Dialogue: 1,0:06:08.37,0:06:09.58,Default,,0,0,0,,Uh?
+Dialogue: 1,0:06:09.58,0:06:11.16,Default,,0,0,0,,When it comes to\Nwriting reports,
+Dialogue: 1,0:06:11.16,0:06:14.42,Default,,0,0,0,,Tanaka's definitely\Nthe guy for the job.
+Dialogue: 1,0:06:14.42,0:06:16.34,Default,,0,0,0,,That's why I was confused\Nwhen you asked him
+Dialogue: 1,0:06:16.34,0:06:18.34,Default,,0,0,0,,to handle the sports\Nclub negotiations.
+Dialogue: 1,0:06:18.34,0:06:20.17,Default,,0,0,0,,Kimura has better people skills.
+Dialogue: 1,0:06:20.17,0:06:22.84,Default,,0,0,0,,So I had him and\NTanaka switch jobs.
+Dialogue: 1,0:06:22.84,0:06:24.59,Default,,0,0,0,,Your heart's in the right place.
+Dialogue: 1,0:06:24.59,0:06:27.43,Default,,0,0,0,,It's admirable to try and\Ndo everything by yourself.
+Dialogue: 1,0:06:27.43,0:06:29.68,Default,,0,0,0,,Even so, you can't really expect
+Dialogue: 1,0:06:29.68,0:06:31.81,Default,,0,0,0,,to single-handedly\Nsolve every problem.
+Dialogue: 1,0:06:31.81,0:06:33.52,Default,,0,0,0,,You have limits.
+Dialogue: 1,0:06:33.52,0:06:37.36,Default,,0,0,0,,Relax a little, VP.\NYou might like it.
+Dialogue: 1,0:06:38.48,0:06:42.78,Default,,0,0,0,,[REN] He wasn't oblivious.\NHe understood everything.
+Dialogue: 1,0:06:42.78,0:06:45.53,Default,,0,0,0,,Aoshima may have seemed\Ncarefree on the outside,
+Dialogue: 1,0:06:45.53,0:06:49.20,Default,,0,0,0,,but on the inside, he cared\Nmore than just about anyone.
+Dialogue: 1,0:06:49.20,0:06:50.54,Default,,0,0,0,,From that day on,
+Dialogue: 1,0:06:50.54,0:06:53.25,Default,,0,0,0,,I took the president's advice\Nand started asking people
+Dialogue: 1,0:06:53.25,0:06:55.83,Default,,0,0,0,,for help whenever\NI felt overwhelmed.
+Dialogue: 1,0:06:55.83,0:06:58.67,Default,,0,0,0,,And... That's how I know.
+Dialogue: 1,0:06:58.67,0:07:01.76,Default,,0,0,0,,There's only one person\Nwho can help me now!
+Dialogue: 1,0:07:03.26,0:07:06.05,Default,,0,0,0,,[AYA] Whoa! You were the\Nstudent council president
+Dialogue: 1,0:07:06.05,0:07:07.47,Default,,0,0,0,,during your middle school days?
+Dialogue: 1,0:07:07.47,0:07:09.72,Default,,0,0,0,,[MIKI]\NAmazing! How impressive!
+Dialogue: 1,0:07:09.72,0:07:11.01,Default,,0,0,0,,Not really.
+Dialogue: 1,0:07:11.01,0:07:13.31,Default,,0,0,0,,There was an older classmate\Nwho roped me into it.
+Dialogue: 1,0:07:13.31,0:07:15.44,Default,,0,0,0,,And once you're in,\Nyou're kind of stuck.
+Dialogue: 1,0:07:15.44,0:07:18.44,Default,,0,0,0,,Do you think you're gonna run\Nfor high school student council?
+Dialogue: 1,0:07:18.44,0:07:21.32,Default,,0,0,0,,Not at all.\NI have other goals so...
+Dialogue: 1,0:07:21.32,0:07:23.65,Default,,0,0,0,,[REN] Which goals\Nare you referring to?
+Dialogue: 1,0:07:23.65,0:07:27.03,Default,,0,0,0,,[MIDORI] Vice president?\NHow did you find me?
+Dialogue: 1,0:07:27.03,0:07:29.37,Default,,0,0,0,,[REN] Naturally the council\Nkeeps track of all the places
+Dialogue: 1,0:07:29.37,0:07:32.62,Default,,0,0,0,,students are employed.\NI've said it before, but...
+Dialogue: 1,0:07:32.62,0:07:33.87,Default,,0,0,0,,I really need your help
+Dialogue: 1,0:07:33.87,0:07:35.62,Default,,0,0,0,,preparing for the\Nschool festival!
+Dialogue: 1,0:07:35.62,0:07:38.54,Default,,0,0,0,,A mind like yours is\Nmeant for this stuff!
+Dialogue: 1,0:07:38.54,0:07:40.25,Default,,0,0,0,,Um. You know...
+Dialogue: 1,0:07:40.25,0:07:42.50,Default,,0,0,0,,I've been meaning to\Nask you something.
+Dialogue: 1,0:07:42.50,0:07:44.76,Default,,0,0,0,,How exactly do you\Ntwo know each other?
+Dialogue: 1,0:07:44.76,0:07:47.89,Default,,0,0,0,,From middle school.\NWe were both on student council.
+Dialogue: 1,0:07:47.89,0:07:50.72,Default,,0,0,0,,That's right! We were quite\Nthe team back in the day!
+Dialogue: 1,0:07:50.72,0:07:53.85,Default,,0,0,0,,If the school was putting on\Nan event, we were running it!
+Dialogue: 1,0:07:53.85,0:07:56.10,Default,,0,0,0,,[MIKI] She must be\Nthe older classmate.
+Dialogue: 1,0:07:56.10,0:07:58.56,Default,,0,0,0,,The one who roped her\Ninto middle school politics.
+Dialogue: 1,0:07:58.56,0:08:01.19,Default,,0,0,0,,C'mon! You have nothing to\Nlose and everything to gain
+Dialogue: 1,0:08:01.19,0:08:02.57,Default,,0,0,0,,if you lend me a hand.
+Dialogue: 1,0:08:02.57,0:08:04.94,Default,,0,0,0,,I'll make you a shoo-in\Nfor the next election!
+Dialogue: 1,0:08:04.94,0:08:08.07,Default,,0,0,0,,Then the two of us can run the\Nschool just like we did before!
+Dialogue: 1,0:08:08.07,0:08:09.28,Default,,0,0,0,,Sound like a plan?
+Dialogue: 1,0:08:09.28,0:08:10.57,Default,,0,0,0,,I'm sorry.
+Dialogue: 1,0:08:10.57,0:08:13.04,Default,,0,0,0,,But this isn't the first time\NI've turned down your offer.
+Dialogue: 1,0:08:13.04,0:08:15.25,Default,,0,0,0,,I'm too preoccupied\Nwith personal matters.
+Dialogue: 1,0:08:15.25,0:08:17.96,Default,,0,0,0,,Organizing the festival is\Nsimply out of the question.
+Dialogue: 1,0:08:17.96,0:08:20.29,Default,,0,0,0,,[REN] I don't know what personal\Nmatters you're talking about
+Dialogue: 1,0:08:20.29,0:08:21.71,Default,,0,0,0,,but I do know you\Ncould always do
+Dialogue: 1,0:08:21.71,0:08:23.38,Default,,0,0,0,,part-time work during college!
+Dialogue: 1,0:08:23.38,0:08:24.42,Default,,0,0,0,,Don't waste your youth
+Dialogue: 1,0:08:24.42,0:08:26.09,Default,,0,0,0,,struggling to make\Nsome quick cash.
+Dialogue: 1,0:08:26.09,0:08:28.26,Default,,0,0,0,,Take advantage of the\Nopportunity you have!
+Dialogue: 1,0:08:28.26,0:08:29.34,Default,,0,0,0,,Kay?
+Dialogue: 1,0:08:29.34,0:08:31.68,Default,,0,0,0,,[MIDORI] Actually,\NI don't just work here
+Dialogue: 1,0:08:31.68,0:08:33.72,Default,,0,0,0,,so I can maintain a\Nstable source of income.
+Dialogue: 1,0:08:33.72,0:08:36.56,Default,,0,0,0,,Huh? It's not\Nbecause of money?
+Dialogue: 1,0:08:36.56,0:08:38.89,Default,,0,0,0,,What else could be driving you?
+Dialogue: 1,0:08:38.89,0:08:42.31,Default,,0,0,0,,[MIDORI] I'm working here\Nto make my dream come true.
+Dialogue: 1,0:08:42.31,0:08:44.32,Default,,0,0,0,,Your dream?
+Dialogue: 1,0:08:44.32,0:08:47.99,Default,,0,0,0,,[REN]\NOkay. Care to elaborate?
+Dialogue: 1,0:08:47.99,0:08:49.95,Default,,0,0,0,,I'm a big fan of board games.
+Dialogue: 1,0:08:49.95,0:08:52.49,Default,,0,0,0,,But sometimes playing\Nthem just isn't enough.
+Dialogue: 1,0:08:52.49,0:08:54.24,Default,,0,0,0,,I want to create them.
+Dialogue: 1,0:08:54.24,0:08:56.62,Default,,0,0,0,,[BOTH gasp]
+Dialogue: 1,0:08:56.62,0:08:59.29,Default,,0,0,0,,That's the dream?
+Dialogue: 1,0:08:59.29,0:09:03.50,Default,,0,0,0,,[laughs] You have got\Nto be kidding me!
+Dialogue: 1,0:09:03.50,0:09:05.05,Default,,0,0,0,,I don't know what\NI was expecting,
+Dialogue: 1,0:09:05.05,0:09:07.21,Default,,0,0,0,,but "creating games" was not it!
+Dialogue: 1,0:09:07.21,0:09:08.59,Default,,0,0,0,,What's so funny?
+Dialogue: 1,0:09:08.59,0:09:10.26,Default,,0,0,0,,Everything about it!
+Dialogue: 1,0:09:10.26,0:09:12.51,Default,,0,0,0,,You really don't hear\Nhow silly you sound?
+Dialogue: 1,0:09:12.51,0:09:15.43,Default,,0,0,0,,Board games are totally\Noutdated and uncool.
+Dialogue: 1,0:09:15.43,0:09:18.27,Default,,0,0,0,,I didn't even know people\Nstill bothered to play them.
+Dialogue: 1,0:09:18.27,0:09:20.81,Default,,0,0,0,,It's as laughable\Nas it is ludicrous.
+Dialogue: 1,0:09:20.81,0:09:23.52,Default,,0,0,0,,I think it'd be best to drop\Nthis worthless hobby.
+Dialogue: 1,0:09:23.52,0:09:25.15,Default,,0,0,0,,I'm only looking out for you!
+Dialogue: 1,0:09:25.15,0:09:27.36,Default,,0,0,0,,Your new dream could\Nbe student council!
+Dialogue: 1,0:09:27.36,0:09:29.19,Default,,0,0,0,,[MIKI]\NIt's not a worthless hobby!
+Dialogue: 1,0:09:29.19,0:09:30.11,Default,,0,0,0,,[gasps]
+Dialogue: 1,0:09:30.11,0:09:31.41,Default,,0,0,0,,[MIDORI]\NMiki...
+Dialogue: 1,0:09:31.41,0:09:33.32,Default,,0,0,0,,I'm sorry. Say what?
+Dialogue: 1,0:09:33.32,0:09:37.20,Default,,0,0,0,,Um... Well... I said that\Nboard games have worth.
+Dialogue: 1,0:09:37.20,0:09:39.20,Default,,0,0,0,,This is an "AB" conversation
+Dialogue: 1,0:09:39.20,0:09:41.54,Default,,0,0,0,,so you can "C" yourself\Nout anytime.
+Dialogue: 1,0:09:41.54,0:09:42.37,Default,,0,0,0,,[gasps]
+Dialogue: 1,0:09:42.37,0:09:45.00,Default,,0,0,0,,We're not bystanders!\NWe're her friends!
+Dialogue: 1,0:09:45.00,0:09:46.34,Default,,0,0,0,,And it's like Miki said,
+Dialogue: 1,0:09:46.34,0:09:48.63,Default,,0,0,0,,board games are\Nfar from worthless.
+Dialogue: 1,0:09:48.63,0:09:50.80,Default,,0,0,0,,They're not outdated, either!
+Dialogue: 1,0:09:50.80,0:09:53.22,Default,,0,0,0,,They're more fun than\Nyou can possibly imagine!
+Dialogue: 1,0:09:53.22,0:09:55.72,Default,,0,0,0,,You both... believe that?
+Dialogue: 1,0:09:55.72,0:09:56.56,Default,,0,0,0,,[scoffs]
+Dialogue: 1,0:09:56.56,0:09:59.10,Default,,0,0,0,,Think I care how fun you\Nfind your little pastime?
+Dialogue: 1,0:09:59.10,0:10:00.77,Default,,0,0,0,,You're seriously deluded.
+Dialogue: 1,0:10:00.77,0:10:02.23,Default,,0,0,0,,These games you're\Ngoing on about
+Dialogue: 1,0:10:02.23,0:10:04.15,Default,,0,0,0,,are nothing but a\Nhuge waste of time.
+Dialogue: 1,0:10:04.15,0:10:06.48,Default,,0,0,0,,And you'll never\Nconvince me otherwise.
+Dialogue: 1,0:10:06.48,0:10:07.82,Default,,0,0,0,,Midori has potential!
+Dialogue: 1,0:10:07.82,0:10:10.99,Default,,0,0,0,,She should use her talent to\Ndo something of actual value!
+Dialogue: 1,0:10:10.99,0:10:13.49,Default,,0,0,0,,She and I practically\Nran our middle school.
+Dialogue: 1,0:10:13.49,0:10:16.28,Default,,0,0,0,,I know her better than you do.
+Dialogue: 1,0:10:16.28,0:10:17.95,Default,,0,0,0,,I work hard.
+Dialogue: 1,0:10:19.49,0:10:21.33,Default,,0,0,0,,[REN] I became a member\Nof the student council
+Dialogue: 1,0:10:21.33,0:10:23.62,Default,,0,0,0,,because I want to\Nsee everyone smile.
+Dialogue: 1,0:10:23.62,0:10:27.34,Default,,0,0,0,,Midori! I thought you felt\Nthe same way that I do!
+Dialogue: 1,0:10:29.25,0:10:31.30,Default,,0,0,0,,Value differs from\Nperson to person.
+Dialogue: 1,0:10:31.30,0:10:32.80,Default,,0,0,0,,It's very subjective.
+Dialogue: 1,0:10:32.80,0:10:34.59,Default,,0,0,0,,One might view\Nsomething as trash
+Dialogue: 1,0:10:34.59,0:10:36.43,Default,,0,0,0,,while others might view\Nthat same something
+Dialogue: 1,0:10:36.43,0:10:38.01,Default,,0,0,0,,as a priceless treasure.
+Dialogue: 1,0:10:38.01,0:10:40.56,Default,,0,0,0,,Projecting your values\Nonto me won't be effective,
+Dialogue: 1,0:10:40.56,0:10:43.14,Default,,0,0,0,,because what you\Ntrashed I treasure.
+Dialogue: 1,0:10:43.14,0:10:44.39,Default,,0,0,0,,[REN gasps]
+Dialogue: 1,0:10:44.39,0:10:46.36,Default,,0,0,0,,[REN]\NYes. That's it.
+Dialogue: 1,0:10:46.36,0:10:48.69,Default,,0,0,0,,That unbreakable willpower\Nthat never falters under
+Dialogue: 1,0:10:48.69,0:10:52.28,Default,,0,0,0,,any amount of pressure.\NShe's composed and controlled.
+Dialogue: 1,0:10:52.28,0:10:55.78,Default,,0,0,0,,And as cool as a winter breeze\Neven after being taunted!
+Dialogue: 1,0:10:55.78,0:10:58.16,Default,,0,0,0,,It's settled. She has\Nto be my successor.
+Dialogue: 1,0:10:58.16,0:11:00.49,Default,,0,0,0,,I won't take no for an answer!
+Dialogue: 1,0:11:00.49,0:11:01.58,Default,,0,0,0,,Just so you know,
+Dialogue: 1,0:11:01.58,0:11:03.87,Default,,0,0,0,,I'm not leaving until\Nyou agree to my terms.
+Dialogue: 1,0:11:03.87,0:11:05.50,Default,,0,0,0,,That could pose a problem.
+Dialogue: 1,0:11:05.50,0:11:08.59,Default,,0,0,0,,Especially when the\Ncustomers start filing in.
+Dialogue: 1,0:11:11.21,0:11:14.34,Default,,0,0,0,,[MIDORI] Why don't we play a\Ngame to settle this? All right?
+Dialogue: 1,0:11:14.34,0:11:15.76,Default,,0,0,0,,I'm listening.
+Dialogue: 1,0:11:15.76,0:11:17.80,Default,,0,0,0,,[MIDORI] A good old-fashioned\Nbattle of wits.
+Dialogue: 1,0:11:17.80,0:11:19.22,Default,,0,0,0,,If you manage to beat me,
+Dialogue: 1,0:11:19.22,0:11:21.68,Default,,0,0,0,,I'll do as you ask and\Nteam up with you again.
+Dialogue: 1,0:11:21.68,0:11:23.85,Default,,0,0,0,,But should you lose,\Nyou have to give up
+Dialogue: 1,0:11:23.85,0:11:25.64,Default,,0,0,0,,on recruiting me for\Nstudent council.
+Dialogue: 1,0:11:25.64,0:11:26.52,Default,,0,0,0,,[AYA, MIKI]\NUh...
+Dialogue: 1,0:11:26.52,0:11:29.06,Default,,0,0,0,,If you're serious,\Nthen I'm on board.
+Dialogue: 1,0:11:29.06,0:11:32.69,Default,,0,0,0,,So then, what kind of game\Ndid you have in mind, Midori?
+Dialogue: 1,0:11:32.69,0:11:33.78,Default,,0,0,0,,[MIDORI]\NThis one.
+Dialogue: 1,0:11:33.78,0:11:37.20,Default,,0,0,0,,The game that will decide\Nour fate is 6 Nimmt.
+Dialogue: 1,0:11:44.20,0:11:46.54,Default,,0,0,0,,6 Nimmt is fairly simple.
+Dialogue: 1,0:11:46.54,0:11:49.29,Default,,0,0,0,,We start by shuffling\Nthe entire deck of cards.
+Dialogue: 1,0:11:49.29,0:11:52.59,Default,,0,0,0,,They're numbered 1 through 104.
+Dialogue: 1,0:11:52.59,0:11:54.92,Default,,0,0,0,,Each player is dealt ten cards.
+Dialogue: 1,0:11:54.92,0:11:57.72,Default,,0,0,0,,Then four cards are drawn from\Nthe deck and placed faceup
+Dialogue: 1,0:11:57.72,0:12:00.22,Default,,0,0,0,,on the table for everyone's\Nviewing pleasure.
+Dialogue: 1,0:12:00.22,0:12:01.93,Default,,0,0,0,,As for the gameplay rules,
+Dialogue: 1,0:12:01.93,0:12:05.02,Default,,0,0,0,,everyone chooses a card from\Ntheir hand and puts it facedown.
+Dialogue: 1,0:12:05.02,0:12:08.81,Default,,0,0,0,,When everyone is ready,\Nall cards are revealed together.
+Dialogue: 1,0:12:09.81,0:12:12.27,Default,,0,0,0,,[MIDORI] The cards are then laid\Nnext to each other on the table,
+Dialogue: 1,0:12:12.27,0:12:14.73,Default,,0,0,0,,starting from the\Nsmallest number.
+Dialogue: 1,0:12:14.73,0:12:15.94,Default,,0,0,0,,Keep in mind
+Dialogue: 1,0:12:15.94,0:12:19.36,Default,,0,0,0,,you have to put each card after\Nthe number it's closest to.
+Dialogue: 1,0:12:19.36,0:12:24.49,Default,,0,0,0,,For instance, the cards in this\Nscenario would look like...
+Dialogue: 1,0:12:24.49,0:12:25.50,Default,,0,0,0,,...this!
+Dialogue: 1,0:12:25.50,0:12:27.00,Default,,0,0,0,,Oh, I gotcha!
+Dialogue: 1,0:12:27.00,0:12:28.25,Default,,0,0,0,,Then what?
+Dialogue: 1,0:12:28.25,0:12:29.54,Default,,0,0,0,,[MIDORI]\NThe process is repeated
+Dialogue: 1,0:12:29.54,0:12:31.75,Default,,0,0,0,,until we play every\Ncard in our hand.
+Dialogue: 1,0:12:31.75,0:12:33.92,Default,,0,0,0,,Pay attention to the\Nsixth card, though.
+Dialogue: 1,0:12:33.92,0:12:36.55,Default,,0,0,0,,The person who plays\Nthe sixth card in a row
+Dialogue: 1,0:12:36.55,0:12:39.01,Default,,0,0,0,,must take the five cards\Nthat come before it.
+Dialogue: 1,0:12:39.01,0:12:41.18,Default,,0,0,0,,The last card that was\Nplayed then gets placed
+Dialogue: 1,0:12:41.18,0:12:44.22,Default,,0,0,0,,at the front of the new row.
+Dialogue: 1,0:12:44.22,0:12:46.22,Default,,0,0,0,,Is that a good thing?
+Dialogue: 1,0:12:46.22,0:12:48.56,Default,,0,0,0,,[MIDORI] See those things\Nat the top of the cards?
+Dialogue: 1,0:12:48.56,0:12:49.85,Default,,0,0,0,,[AYA]\NAh! Little cows!
+Dialogue: 1,0:12:49.85,0:12:52.61,Default,,0,0,0,,After all ten of your cards\Nhave been put into play
+Dialogue: 1,0:12:52.61,0:12:54.27,Default,,0,0,0,,you count the number\Nof cows you acquired
+Dialogue: 1,0:12:54.27,0:12:55.98,Default,,0,0,0,,and the one with the most loses.
+Dialogue: 1,0:12:55.98,0:12:58.07,Default,,0,0,0,,Uh. So you don't want cows?
+Dialogue: 1,0:12:58.07,0:12:58.99,Default,,0,0,0,,Correct.
+Dialogue: 1,0:12:58.99,0:13:01.82,Default,,0,0,0,,Though you may not want them,\Nthey do still serve a purpose.
+Dialogue: 1,0:13:01.82,0:13:04.24,Default,,0,0,0,,You force them on\Nthe other players.
+Dialogue: 1,0:13:04.24,0:13:07.70,Default,,0,0,0,,[MIKI, AYA]\NWhat a strange concept!
+Dialogue: 1,0:13:07.70,0:13:09.50,Default,,0,0,0,,[MIDORI]\NOne more thing to make note of.
+Dialogue: 1,0:13:09.50,0:13:11.08,Default,,0,0,0,,If the card you\Nplay has a number
+Dialogue: 1,0:13:11.08,0:13:13.38,Default,,0,0,0,,that's less than all the\Nother cards on the table,
+Dialogue: 1,0:13:13.38,0:13:15.75,Default,,0,0,0,,you can select any\Nof the four rows
+Dialogue: 1,0:13:15.75,0:13:19.55,Default,,0,0,0,,and add all of those cards\Nto your personal collection.
+Dialogue: 1,0:13:19.55,0:13:21.97,Default,,0,0,0,,And you can really pick\Nany row you want to?
+Dialogue: 1,0:13:21.97,0:13:23.26,Default,,0,0,0,,Yes, that's right.
+Dialogue: 1,0:13:23.26,0:13:24.93,Default,,0,0,0,,And most of the time\Nyou'll want to choose
+Dialogue: 1,0:13:24.93,0:13:26.72,Default,,0,0,0,,the row with the\Nleast number of cows.
+Dialogue: 1,0:13:26.72,0:13:28.35,Default,,0,0,0,,So that's the gist of it?
+Dialogue: 1,0:13:28.35,0:13:30.39,Default,,0,0,0,,That's right. The full gist.
+Dialogue: 1,0:13:30.39,0:13:33.40,Default,,0,0,0,,Gimme a break. I thought\Nthis was a game of fate.
+Dialogue: 1,0:13:33.40,0:13:35.11,Default,,0,0,0,,It's rudimentary at best.
+Dialogue: 1,0:13:35.11,0:13:37.23,Default,,0,0,0,,Are you really going to\Nfollow through if I win?
+Dialogue: 1,0:13:37.23,0:13:38.99,Default,,0,0,0,,[MIDORI]\NYes. You have my word.
+Dialogue: 1,0:13:38.99,0:13:41.40,Default,,0,0,0,,Perfect. Let's get this\Nshow on the road!
+Dialogue: 1,0:13:41.40,0:13:42.99,Default,,0,0,0,,Yeah! Let's do this!
+Dialogue: 1,0:13:42.99,0:13:45.70,Default,,0,0,0,,[MIKI whimpers]
+Dialogue: 1,0:13:45.70,0:13:47.24,Default,,0,0,0,,[MIDORI]\NOkay, everyone.
+Dialogue: 1,0:13:47.24,0:13:50.00,Default,,0,0,0,,Select a card and\Nplace it facedown.
+Dialogue: 1,0:13:50.00,0:13:51.67,Default,,0,0,0,,Reveal them all together.
+Dialogue: 1,0:13:51.67,0:13:53.71,Default,,0,0,0,,Right... now!
+Dialogue: 1,0:13:54.96,0:13:58.38,Default,,0,0,0,,Next we match them with the\Nfour rows and put them in order.
+Dialogue: 1,0:13:58.38,0:14:00.76,Default,,0,0,0,,[MIKI] Hmm... It seems\Nrather unbalanced.
+Dialogue: 1,0:14:00.76,0:14:02.63,Default,,0,0,0,,An unbalanced beginning is good.
+Dialogue: 1,0:14:02.63,0:14:05.97,Default,,0,0,0,,Honest. It makes for\Na better second round.
+Dialogue: 1,0:14:05.97,0:14:08.81,Default,,0,0,0,,Flip your card. Right... now!
+Dialogue: 1,0:14:08.81,0:14:12.52,Default,,0,0,0,,Huh?! The second row is just one\Nmeasly little card away!
+Dialogue: 1,0:14:12.52,0:14:14.40,Default,,0,0,0,,This could be bad.
+Dialogue: 1,0:14:14.40,0:14:15.77,Default,,0,0,0,,[REN]\NHuh...
+Dialogue: 1,0:14:15.77,0:14:17.77,Default,,0,0,0,,[REN]\NThis is a piece of cake.
+Dialogue: 1,0:14:17.77,0:14:23.24,Default,,0,0,0,,There's a 48 on the table, which\Nmakes this card a safe bet.
+Dialogue: 1,0:14:23.24,0:14:24.74,Default,,0,0,0,,All that talk of her pipe dream
+Dialogue: 1,0:14:24.74,0:14:26.78,Default,,0,0,0,,kind of built up\Nmy expectations.
+Dialogue: 1,0:14:26.78,0:14:30.75,Default,,0,0,0,,But there's nothing remotely\Nfun about this stupid game.
+Dialogue: 1,0:14:30.75,0:14:31.91,Default,,0,0,0,,Don't worry Midori.
+Dialogue: 1,0:14:31.91,0:14:34.75,Default,,0,0,0,,I will defeat you and reawaken\Nyour true potential!
+Dialogue: 1,0:14:34.75,0:14:38.46,Default,,0,0,0,,Time to flip! Here we go!
+Dialogue: 1,0:14:38.46,0:14:39.42,Default,,0,0,0,,All right!
+Dialogue: 1,0:14:39.42,0:14:41.51,Default,,0,0,0,,My 49 goes right next to the 48.
+Dialogue: 1,0:14:41.51,0:14:42.67,Default,,0,0,0,,I'm good to go!
+Dialogue: 1,0:14:42.67,0:14:43.84,Default,,0,0,0,,[MIDORI]\NOne moment, if you please.
+Dialogue: 1,0:14:43.84,0:14:45.18,Default,,0,0,0,,Uh?
+Dialogue: 1,0:14:45.18,0:14:47.14,Default,,0,0,0,,The card I played was a 7.
+Dialogue: 1,0:14:47.14,0:14:49.60,Default,,0,0,0,,Which makes it the smallest\Nnumber on the table.
+Dialogue: 1,0:14:49.60,0:14:51.18,Default,,0,0,0,,So I get to take a row.
+Dialogue: 1,0:14:51.18,0:14:52.43,Default,,0,0,0,,[BOTH gasp]
+Dialogue: 1,0:14:52.43,0:14:55.56,Default,,0,0,0,,[MIDORI] I think I'll be\Ntaking this 48 for myself.
+Dialogue: 1,0:14:55.56,0:15:01.19,Default,,0,0,0,,What? So then... Where is\Nmy 49 supposed to end up?
+Dialogue: 1,0:15:01.19,0:15:01.86,Default,,0,0,0,,[REN whimpers]
+Dialogue: 1,0:15:01.86,0:15:04.91,Default,,0,0,0,,Oh, my. I do believe\Nyour card makes six.
+Dialogue: 1,0:15:04.91,0:15:07.82,Default,,0,0,0,,Would you be so kind as\Nto take the other five?
+Dialogue: 1,0:15:07.82,0:15:09.99,Default,,0,0,0,,Is this for real?!
+Dialogue: 1,0:15:09.99,0:15:11.75,Default,,0,0,0,,Your reaction tells me\Nthat was a card
+Dialogue: 1,0:15:11.75,0:15:13.37,Default,,0,0,0,,you thought was completely safe.
+Dialogue: 1,0:15:13.37,0:15:15.37,Default,,0,0,0,,Such is the nature of 6 Nimmt.
+Dialogue: 1,0:15:15.37,0:15:16.88,Default,,0,0,0,,Plot twists are endless.
+Dialogue: 1,0:15:16.88,0:15:18.04,Default,,0,0,0,,Heads up.
+Dialogue: 1,0:15:18.04,0:15:20.67,Default,,0,0,0,,Midori is straight up\Nmerciless today!
+Dialogue: 1,0:15:20.67,0:15:21.96,Default,,0,0,0,,Uh-huh.
+Dialogue: 1,0:15:21.96,0:15:23.26,Default,,0,0,0,,[REN]\NShe got me.
+Dialogue: 1,0:15:23.26,0:15:26.30,Default,,0,0,0,,She turned what should've been\Nmy safety into my destruction!
+Dialogue: 1,0:15:26.30,0:15:28.93,Default,,0,0,0,,How could I know she could\Npull tricks like that?
+Dialogue: 1,0:15:28.93,0:15:31.39,Default,,0,0,0,,[MIDORI] Okay. Time to\Npick your next card.
+Dialogue: 1,0:15:31.39,0:15:32.56,Default,,0,0,0,,[REN gasping]
+Dialogue: 1,0:15:32.56,0:15:33.98,Default,,0,0,0,,[REN]\NI would pick a card,
+Dialogue: 1,0:15:33.98,0:15:37.40,Default,,0,0,0,,but suddenly I can't decide\Nbecause none of them feel safe!
+Dialogue: 1,0:15:37.40,0:15:39.81,Default,,0,0,0,,This game is... scary!
+Dialogue: 1,0:15:39.81,0:15:42.82,Default,,0,0,0,,[MIDORI]\NCome on. Hurry it up!
+Dialogue: 1,0:15:42.82,0:15:46.32,Default,,0,0,0,,[REN]\NIt's scary, but in a fun way!
+Dialogue: 1,0:15:47.91,0:15:51.45,Default,,0,0,0,,[REN] The fourth row\Nonly has four cards.
+Dialogue: 1,0:15:51.45,0:15:54.45,Default,,0,0,0,,Bingo. Can't trick me this time.
+Dialogue: 1,0:15:54.45,0:15:56.79,Default,,0,0,0,,[MIDORI]\NAnd flip!
+Dialogue: 1,0:15:58.04,0:15:59.00,Default,,0,0,0,,[MIKI gasps]
+Dialogue: 1,0:15:59.00,0:16:01.34,Default,,0,0,0,,Wait. That's 73!
+Dialogue: 1,0:16:01.34,0:16:02.92,Default,,0,0,0,,[MIKI]\NYes. It is.
+Dialogue: 1,0:16:02.92,0:16:04.92,Default,,0,0,0,,[MIDORI]\NThat lands your 74 here.
+Dialogue: 1,0:16:04.92,0:16:07.13,Default,,0,0,0,,Making it another\Nsixth card to a set.
+Dialogue: 1,0:16:07.13,0:16:09.22,Default,,0,0,0,,Oh. I didn't mean to!
+Dialogue: 1,0:16:09.22,0:16:10.68,Default,,0,0,0,,I wouldn't fret too much.
+Dialogue: 1,0:16:10.68,0:16:12.51,Default,,0,0,0,,That's just how\Nthe game is played.
+Dialogue: 1,0:16:12.51,0:16:15.43,Default,,0,0,0,,[whimpering] Again?
+Dialogue: 1,0:16:15.43,0:16:16.60,Default,,0,0,0,,[MIDORI]\NReady, go!
+Dialogue: 1,0:16:16.60,0:16:19.10,Default,,0,0,0,,[REN]\NThis is a conspiracy!
+Dialogue: 1,0:16:19.10,0:16:20.27,Default,,0,0,0,,[MIDORI]\NLet's flip!
+Dialogue: 1,0:16:20.27,0:16:23.02,Default,,0,0,0,,Oh, no! I'm a failure!
+Dialogue: 1,0:16:27.03,0:16:30.03,Default,,0,0,0,,[MIDORI]\NI accumulated two cute cows.
+Dialogue: 1,0:16:30.03,0:16:32.16,Default,,0,0,0,,I ended up with seven of them.
+Dialogue: 1,0:16:32.16,0:16:33.54,Default,,0,0,0,,Well, what about you?
+Dialogue: 1,0:16:33.54,0:16:36.71,Default,,0,0,0,,Not bad. I just have four.
+Dialogue: 1,0:16:36.71,0:16:37.66,Default,,0,0,0,,[BOTH]\NHm?
+Dialogue: 1,0:16:37.66,0:16:41.00,Default,,0,0,0,,So? What was your final score?
+Dialogue: 1,0:16:41.00,0:16:43.13,Default,,0,0,0,,Ha! What does it matter?
+Dialogue: 1,0:16:43.13,0:16:44.38,Default,,0,0,0,,[MIKI, AYA]\NUh!
+Dialogue: 1,0:16:44.38,0:16:45.92,Default,,0,0,0,,Yeah. Whatever.
+Dialogue: 1,0:16:45.92,0:16:48.43,Default,,0,0,0,,We all know I lost. No big deal.
+Dialogue: 1,0:16:48.43,0:16:50.76,Default,,0,0,0,,I'm not ashamed to admit defeat.
+Dialogue: 1,0:16:50.76,0:16:53.68,Default,,0,0,0,,Or to admit that game was fun.
+Dialogue: 1,0:16:53.68,0:16:54.93,Default,,0,0,0,,[AYA, MIKI laugh]
+Dialogue: 1,0:16:54.93,0:16:57.85,Default,,0,0,0,,[REN]\NBut even so! I won't accept it!
+Dialogue: 1,0:16:57.85,0:17:00.65,Default,,0,0,0,,Why do you have to be the one\Nwho makes these trivial things?
+Dialogue: 1,0:17:00.65,0:17:01.52,Default,,0,0,0,,[MIDORI]\NWhy not?
+Dialogue: 1,0:17:01.52,0:17:02.65,Default,,0,0,0,,[gasps]
+Dialogue: 1,0:17:02.65,0:17:06.03,Default,,0,0,0,,In my mind, games are the\Nbridge that connect people.
+Dialogue: 1,0:17:06.03,0:17:08.49,Default,,0,0,0,,They span borders\Nand generations.
+Dialogue: 1,0:17:08.49,0:17:11.74,Default,,0,0,0,,The maker of 6 Nimmt\Nsaid something similar.
+Dialogue: 1,0:17:11.74,0:17:12.74,Default,,0,0,0,,[REN gasps]
+Dialogue: 1,0:17:12.74,0:17:14.66,Default,,0,0,0,,[MIDORI]\NGames have an extensive history
+Dialogue: 1,0:17:14.66,0:17:16.29,Default,,0,0,0,,that rivals that of books.
+Dialogue: 1,0:17:16.29,0:17:18.46,Default,,0,0,0,,They have connected, excited,\Nand brought happiness
+Dialogue: 1,0:17:18.46,0:17:21.58,Default,,0,0,0,,to all kinds of people\Nsince ancient times.
+Dialogue: 1,0:17:21.58,0:17:23.29,Default,,0,0,0,,You don't feel they\Nhold any value,
+Dialogue: 1,0:17:23.29,0:17:25.84,Default,,0,0,0,,and I strongly disagree\Nwith you on that front.
+Dialogue: 1,0:17:25.84,0:17:29.17,Default,,0,0,0,,I believe they're an essential\Npart of the human experience.
+Dialogue: 1,0:17:29.17,0:17:30.47,Default,,0,0,0,,You said something earlier
+Dialogue: 1,0:17:30.47,0:17:32.55,Default,,0,0,0,,when you were trying to\Nget your point across.
+Dialogue: 1,0:17:32.55,0:17:34.51,Default,,0,0,0,,[REN] I became a member\Nof the student council
+Dialogue: 1,0:17:34.51,0:17:36.77,Default,,0,0,0,,because I want to\Nsee everyone smile.
+Dialogue: 1,0:17:36.77,0:17:39.85,Default,,0,0,0,,Midori! I thought you felt\Nthe same way that I do!
+Dialogue: 1,0:17:39.85,0:17:41.69,Default,,0,0,0,,[MIDORI]\NI do feel the same.
+Dialogue: 1,0:17:41.69,0:17:44.27,Default,,0,0,0,,I want to create games\Nthat make people smile!
+Dialogue: 1,0:17:44.27,0:17:45.94,Default,,0,0,0,,[AYA, MIKI]\NThat's a great dream!
+Dialogue: 1,0:17:45.94,0:17:48.94,Default,,0,0,0,,[REN grumbles]\NYou! Just you wait!
+Dialogue: 1,0:17:48.94,0:17:51.70,Default,,0,0,0,,I may have lost today,\Nbut I won't give up on you!
+Dialogue: 1,0:17:51.70,0:17:53.16,Default,,0,0,0,,When you finally\Ncome to your senses,
+Dialogue: 1,0:17:53.16,0:17:55.16,Default,,0,0,0,,you know where to find me! Ugh!
+Dialogue: 1,0:17:55.16,0:17:56.58,Default,,0,0,0,,[footsteps]
+Dialogue: 1,0:17:56.58,0:18:00.21,Default,,0,0,0,,What an exit. We might have\Nbeen too hard on her.
+Dialogue: 1,0:18:00.21,0:18:02.00,Default,,0,0,0,,You think so? Maybe...
+Dialogue: 1,0:18:02.00,0:18:03.17,Default,,0,0,0,,She's resilient.
+Dialogue: 1,0:18:03.17,0:18:05.54,Default,,0,0,0,,It would take a lot more than\Nthat to burst her bubble.
+Dialogue: 1,0:18:05.54,0:18:07.34,Default,,0,0,0,,I bet it had the\Nopposite effect.
+Dialogue: 1,0:18:07.34,0:18:10.30,Default,,0,0,0,,Rekindled her festival spark.\NThat's how she is.
+Dialogue: 1,0:18:10.30,0:18:11.34,Default,,0,0,0,,Don't worry.
+Dialogue: 1,0:18:11.34,0:18:13.64,Default,,0,0,0,,Ah, I guess she\Nalready came back.
+Dialogue: 1,0:18:13.64,0:18:14.72,Default,,0,0,0,,[GIRLS scream]
+Dialogue: 1,0:18:14.72,0:18:15.80,Default,,0,0,0,,[MANAGER gasps]
+Dialogue: 1,0:18:15.80,0:18:17.72,Default,,0,0,0,,[MIKI]\NUh. It's only the manager.
+Dialogue: 1,0:18:17.72,0:18:20.48,Default,,0,0,0,,[AYA] I hope scaring us doesn't\Nbecome a habit with you!
+Dialogue: 1,0:18:20.48,0:18:24.10,Default,,0,0,0,,Hey, now. All I did is\Nwalk into my own store!
+Dialogue: 1,0:18:25.61,0:18:27.40,Default,,0,0,0,,[REN] If that's the\Nway it's gonna be,
+Dialogue: 1,0:18:27.40,0:18:29.36,Default,,0,0,0,,then that's the way\Nit's gonna be!
+Dialogue: 1,0:18:29.36,0:18:31.65,Default,,0,0,0,,I can persevere without you.
+Dialogue: 1,0:18:31.65,0:18:34.53,Default,,0,0,0,,I will make this festival a\Nmassive success on my own!
+Dialogue: 1,0:18:34.53,0:18:38.08,Default,,0,0,0,,So go play your games...\NI've got this!
+Dialogue: 1,0:18:39.16,0:18:42.46,Default,,0,0,0,,[MANAGER] Uh! I forgot the\Nlight bulbs for the bathroom.
+Dialogue: 1,0:18:42.46,0:18:44.08,Default,,0,0,0,,Would you like me\Nto retrieve some?
+Dialogue: 1,0:18:44.08,0:18:45.46,Default,,0,0,0,,[MANAGER]\NIt'd be great if you could.
+Dialogue: 1,0:18:45.46,0:18:47.71,Default,,0,0,0,,Hey, I think we should\Nhead out, too.
+Dialogue: 1,0:18:47.71,0:18:53.01,Default,,0,0,0,,Yeah. Let's go home.\NI got my gaming fix for the day!
+Dialogue: 1,0:18:53.01,0:18:56.43,Default,,0,0,0,,[MIKI] Such a neat aspiration.\NTo be someone who invents games.
+Dialogue: 1,0:18:56.43,0:18:58.51,Default,,0,0,0,,Only time will tell\Nif I actually do it.
+Dialogue: 1,0:18:58.51,0:19:01.27,Default,,0,0,0,,Hey, hey! How long have you\Nbeen dreaming this dream?
+Dialogue: 1,0:19:01.27,0:19:04.27,Default,,0,0,0,,Since I first heard\Nthose two words...
+Dialogue: 1,0:19:04.27,0:19:06.44,Default,,0,0,0,,I was tagging along\Nwith my brother.
+Dialogue: 1,0:19:06.44,0:19:07.98,Default,,0,0,0,,[ONO]\NHow's it goin', boss?!
+Dialogue: 1,0:19:07.98,0:19:10.28,Default,,0,0,0,,It's goin' good,\NI can't complain.
+Dialogue: 1,0:19:10.28,0:19:12.44,Default,,0,0,0,,Huh? Who's the rug rat?
+Dialogue: 1,0:19:12.44,0:19:15.28,Default,,0,0,0,,My little sis. I taught\Nher how to play Catan.
+Dialogue: 1,0:19:15.28,0:19:17.16,Default,,0,0,0,,She's officially obsessed.
+Dialogue: 1,0:19:17.16,0:19:19.53,Default,,0,0,0,,She kept begging and pleading\Nfor me to bring her here,
+Dialogue: 1,0:19:19.53,0:19:21.24,Default,,0,0,0,,and as you can see, I caved.
+Dialogue: 1,0:19:21.24,0:19:24.91,Default,,0,0,0,,[MANAGER] Mm. Playing Settlers\Nof Catan at her age ain't easy.
+Dialogue: 1,0:19:24.91,0:19:27.29,Default,,0,0,0,,Maybe your family\Nhas a gaming gene.
+Dialogue: 1,0:19:27.29,0:19:29.25,Default,,0,0,0,,How do you do, young lady?
+Dialogue: 1,0:19:29.25,0:19:31.05,Default,,0,0,0,,Look around for as\Nlong as you like!
+Dialogue: 1,0:19:31.05,0:19:34.13,Default,,0,0,0,,[ONO]\NHey. Mind your manners.
+Dialogue: 1,0:19:34.13,0:19:38.09,Default,,0,0,0,,Thank you for looking after\Nmy stupid brother all the time.
+Dialogue: 1,0:19:38.09,0:19:41.31,Default,,0,0,0,,I'm Midori Ono. You have\Na remarkable store!
+Dialogue: 1,0:19:41.31,0:19:43.02,Default,,0,0,0,,[AYA]\NHuh?! Wait, back up!
+Dialogue: 1,0:19:43.02,0:19:45.48,Default,,0,0,0,,That's how you met the guy\Nwho runs the game shop?
+Dialogue: 1,0:19:45.48,0:19:46.60,Default,,0,0,0,,That's right.
+Dialogue: 1,0:19:46.60,0:19:48.77,Default,,0,0,0,,Which means you've\Nknown him for a while.
+Dialogue: 1,0:19:48.77,0:19:50.40,Default,,0,0,0,,I revisited the shop\Nwith my brother
+Dialogue: 1,0:19:50.40,0:19:52.03,Default,,0,0,0,,on several more occasions.
+Dialogue: 1,0:19:52.03,0:19:54.94,Default,,0,0,0,,Who knows how many games\Nthe three of us went through.
+Dialogue: 1,0:19:54.94,0:19:56.53,Default,,0,0,0,,Then, one day...
+Dialogue: 1,0:19:56.53,0:19:59.57,Default,,0,0,0,,Gotcha! That's a win\Nif I ever saw one!
+Dialogue: 1,0:19:59.57,0:20:03.41,Default,,0,0,0,,Yeah... Hm? You seem\Npretty focused there.
+Dialogue: 1,0:20:03.41,0:20:06.25,Default,,0,0,0,,Or did you zone out because Beat\Nthe Buzzard bored you?
+Dialogue: 1,0:20:06.25,0:20:08.12,Default,,0,0,0,,Uh? Mm-mm!
+Dialogue: 1,0:20:08.12,0:20:10.25,Default,,0,0,0,,I wasn't bored!
+Dialogue: 1,0:20:10.25,0:20:12.30,Default,,0,0,0,,The rules are pretty\Nstraightforward,
+Dialogue: 1,0:20:12.30,0:20:14.26,Default,,0,0,0,,but the wheels in my head\Nare still turning from
+Dialogue: 1,0:20:14.26,0:20:16.01,Default,,0,0,0,,all the thinking I had to do!
+Dialogue: 1,0:20:16.01,0:20:18.89,Default,,0,0,0,,I wonder. Who thought\Nto make this game?
+Dialogue: 1,0:20:18.89,0:20:22.72,Default,,0,0,0,,Whoever that person is,\Nthey're a bona fide genius!
+Dialogue: 1,0:20:22.72,0:20:24.06,Default,,0,0,0,,[BOTH]\NHeh.
+Dialogue: 1,0:20:24.06,0:20:25.98,Default,,0,0,0,,[MANAGER] In Germany,\Npeople who design games
+Dialogue: 1,0:20:25.98,0:20:28.65,Default,,0,0,0,,are referred to as authors.
+Dialogue: 1,0:20:28.65,0:20:30.31,Default,,0,0,0,,Take a closer look\Nand you'll see how
+Dialogue: 1,0:20:30.31,0:20:32.73,Default,,0,0,0,,each game box features\Nthe name of its creator.
+Dialogue: 1,0:20:32.73,0:20:34.61,Default,,0,0,0,,They should be acknowledged\Nfor their handiwork
+Dialogue: 1,0:20:34.61,0:20:36.28,Default,,0,0,0,,just like any other\Nkind of author.
+Dialogue: 1,0:20:36.28,0:20:39.66,Default,,0,0,0,,Manga, books, news articles--\Nyou name it!
+Dialogue: 1,0:20:39.66,0:20:41.78,Default,,0,0,0,,Game authors...
+Dialogue: 1,0:20:41.78,0:20:43.70,Default,,0,0,0,,[MANAGER] But this isn't\Na long-standing tradition
+Dialogue: 1,0:20:43.70,0:20:45.20,Default,,0,0,0,,or anything like that.
+Dialogue: 1,0:20:45.20,0:20:48.46,Default,,0,0,0,,Originally, a game author was\Njust one unknown craftsman
+Dialogue: 1,0:20:48.46,0:20:51.29,Default,,0,0,0,,for a company that\Nproduced games.
+Dialogue: 1,0:20:51.29,0:20:53.92,Default,,0,0,0,,The man who invented Beat the\NBuzzard is actually the one
+Dialogue: 1,0:20:53.92,0:20:56.05,Default,,0,0,0,,responsible for making\Nthe biggest difference
+Dialogue: 1,0:20:56.05,0:20:58.17,Default,,0,0,0,,regarding game author\Nrecognition.
+Dialogue: 1,0:20:58.17,0:21:00.47,Default,,0,0,0,,His name was Alex Randolph.
+Dialogue: 1,0:21:01.43,0:21:02.80,Default,,0,0,0,,He's the one who\Nthought of printing
+Dialogue: 1,0:21:02.80,0:21:05.64,Default,,0,0,0,,the creator's name on\Nthe game box design.
+Dialogue: 1,0:21:05.64,0:21:10.02,Default,,0,0,0,,Later on, his idea would become\Na convention with German games.
+Dialogue: 1,0:21:10.02,0:21:13.52,Default,,0,0,0,,Getting your name on a box\Nmight not sound all that fancy.
+Dialogue: 1,0:21:13.52,0:21:15.57,Default,,0,0,0,,But there is a deeper\Nmeaning to it.
+Dialogue: 1,0:21:15.57,0:21:17.99,Default,,0,0,0,,It's no longer a\Nmanufactured product.
+Dialogue: 1,0:21:17.99,0:21:19.95,Default,,0,0,0,,The moment you lay claim\Nto your creation,
+Dialogue: 1,0:21:19.95,0:21:21.28,Default,,0,0,0,,it becomes a work of art.
+Dialogue: 1,0:21:21.28,0:21:23.16,Default,,0,0,0,,[gasps]
+Dialogue: 1,0:21:24.28,0:21:28.25,Default,,0,0,0,,What a beautiful way to phrase\Nthat. Games are like art, huh?
+Dialogue: 1,0:21:28.25,0:21:31.42,Default,,0,0,0,,I know right?\NIt sounded so enticing.
+Dialogue: 1,0:21:31.42,0:21:34.79,Default,,0,0,0,,That's when my dream\Nfirst formed in my mind.
+Dialogue: 1,0:21:34.79,0:21:35.71,Default,,0,0,0,,[EMILIA]\NMm?
+Dialogue: 1,0:21:35.71,0:21:38.92,Default,,0,0,0,,I will become a game\Nauthor one day!
+Dialogue: 1,0:21:38.92,0:21:41.55,Default,,0,0,0,,Mm. Sounds weird\Nsaying it out loud.
+Dialogue: 1,0:21:41.55,0:21:43.68,Default,,0,0,0,,It isn't weird!\NIt's who you are!
+Dialogue: 1,0:21:43.68,0:21:45.51,Default,,0,0,0,,There isn't a doubt in my mind--
+Dialogue: 1,0:21:45.51,0:21:47.60,Default,,0,0,0,,the game you make\Nwill be as great as you!
+Dialogue: 1,0:21:47.60,0:21:50.14,Default,,0,0,0,,Thank you. Come to think of it,
+Dialogue: 1,0:21:50.14,0:21:52.27,Default,,0,0,0,,the plan was to start\Ntaking steps towards
+Dialogue: 1,0:21:52.27,0:21:55.15,Default,,0,0,0,,turning my dream into a reality\Nonce I began high school.
+Dialogue: 1,0:21:55.15,0:21:58.36,Default,,0,0,0,,A game... author?
+Dialogue: 1,0:23:30.41,0:23:31.91,Default,,0,0,0,,[MIKI]\NIn honor of summer break,
+Dialogue: 1,0:23:31.91,0:23:33.87,Default,,0,0,0,,we take a vacation to Kanazawa.
+Dialogue: 1,0:23:33.87,0:23:36.08,Default,,0,0,0,,We even come across\Na game at the hotel!
+Dialogue: 1,0:23:36.08,0:23:39.21,Default,,0,0,0,,I feel like I've played this\Ngame somewhere before.
+
+ 
